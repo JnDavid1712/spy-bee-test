@@ -24,7 +24,10 @@ export function DashboardLayout({ initialProjects }: { initialProjects: Project[
     );
 
     result.sort((a, b) => {
-      if (orderBy === 'title') return a.title.localeCompare(b.title);
+      if (orderBy === 'title') return a.title.localeCompare(b.title, undefined, {
+        sensitivity: 'base',
+        numeric: true
+      });
       const aCount = countItems(a.incidents, orderBy);
       const bCount = countItems(b.incidents, orderBy);
       return bCount - aCount || a.title.localeCompare(b.title);
