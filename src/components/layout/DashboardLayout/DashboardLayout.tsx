@@ -6,7 +6,6 @@ import { useMemo } from "react";
 import { countItems } from "@/src/utils/projectHelpers";
 import styles from './DashboardLayout.module.css';
 import { useProjectStore } from "@/src/useProjectStore";
-import { ProjectCard } from "../../features/projects/ProjectCard/ProjectCard";
 import { ProjectList } from "../../features/projects/ProjectList/ProjectList";
 import { Map } from "../../features/map/Map";
 import { SummaryButton } from "../../features/summary/SummaryButton/SummaryButton";
@@ -50,19 +49,15 @@ export function DashboardLayout({ initialProjects }: { initialProjects: Project[
         <SummaryButton />
         <div className={styles.contentContainer}>
           <div className={styles.projectsContainer}>
-            {view === 'grid' ? (
-              <div className={styles.grid}>
-                {paginatedProjects.map(project => (
-                  <ProjectCard key={project._id} project={project} />
-                ))}
-              </div>
-            ) : view === 'list' ? (
+            {view === 'list' ? (
               <ProjectList projects={paginatedProjects} />
-            ) : (
+            ) : view === 'map' ? (
               <div className={styles.mapContainer}>
                 <Map projects={paginatedProjects} />
                 <ProjectList projects={paginatedProjects} />
               </div>
+            ) : (
+              <ProjectList projects={paginatedProjects} />
             )}
 
           </div>
