@@ -1,0 +1,21 @@
+.button{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    padding: 0rem 1.2rem;
+    min-width: fit-content;
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: var(--border-radius);
+    -webkit-border-radius: var(--border-radius);
+    -moz-border-radius: var(--border-radius);
+    -ms-border-radius: var(--border-radius);
+    -o-border-radius: var(--border-radius);
+}
+
+@media (max-width: 1100px) {
+    .button {
+        padding: 0.5rem 1rem;
+    }
+}

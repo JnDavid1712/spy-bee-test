@@ -1,0 +1,92 @@
+.summaryButton {
+    max-width: fit-content;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 11;
+    padding: 0.8rem;
+    background-color: var(--color-surface);
+    border-radius: var(--border-radius);
+    -webkit-border-radius: var(--border-radius);
+    -moz-border-radius: var(--border-radius);
+    -ms-border-radius: var(--border-radius);
+    -o-border-radius: var(--border-radius);
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.1);
+    opacity: 1;
+    -webkit-transition: opacity 0.3s ease;
+    -moz-transition: opacity 0.3s ease;
+    -ms-transition: opacity 0.3s ease;
+    -o-transition: opacity 0.3s ease;
+}
+
+.summaryButton.active {
+    padding: 0px;
+}
+
+.backIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: -1.5rem;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    background-color: var(--color-surface);
+    padding: 0.2rem;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.15);
+    transition: left 0.3s ease, top 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.summaryButton.active {
+    right: 1rem;
+    padding: 0.2rem;
+    top: 1.2rem;
+    max-width: fit-content;
+    transform: rotate(180deg);
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    transition: left 0.3s ease, top 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    -webkit-transition: left 0.3s ease, top 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    -moz-transition: left 0.3s ease, top 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    -ms-transition: left 0.3s ease, top 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    -o-transition: left 0.3s ease, top 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.icon {
+    stroke: var(--text-main);
+    color: var(--text-main);
+}
+
+.desktopOnly {
+    display: block;
+}
+
+
+@media (max-width: 1100px) {
+    .summaryButton {
+        padding: 0.6rem;
+    }
+
+    .summaryButton.active {
+        top: 1rem;
+        z-index: 200;
+        padding: 0px;
+    }
+
+    .desktopOnly {
+        display: none;
+        padding: 0px;
+    }
+}

@@ -1,0 +1,59 @@
+:root {
+  --color-primary: #F5C747;      
+  --color-primary-hover: #EBB002;
+  --color-secondary: #2D2D2D;    
+  
+  --color-bg-main: #F9F9F9;      
+  --color-surface: #FFFFFF;      
+  --color-bg-hover: #F1F1F1;    
+  --color-border: #D6D6D6;       
+
+  --status-active-bg: #D1FAE5;  
+  --status-active-text: #059669; 
+  --status-inactive-bg: #FEE2E2;
+  --status-inactive-text: #B91C1C;
+  --status-pending-payment-bg: #FFF7ED;
+  --status-pending-payment-text: #92400E;
+  --status-suspended-bg: #FEF3C7;
+  --status-suspended-text: #92400E;
+
+  --plan-small-bg: #B45309;    
+  --plan-advanced-bg: #6B7280;   
+  --plan-big-bg: #E6B93F;    
+
+  --text-main: #434446;          
+  --text-muted: #959799;         
+  --text-placeholder: #9CA3AF;   
+  --text-table-header: #757577;
+  --text-light: #FFFFFF;    
+  --text-muted-light: #FBFBFB; 
+
+  --avatar-text: #92400E;       
+
+  --border-radius: 0.3rem;
+  --inner-border-radius: 0.24rem;
+}
+
+
+
+* {
+  padding: 0px;
+}
+
+body, html, h1, h2, h3, h4, h5, h6, p, ul, ol, li {
+  margin: 0px;
+}
+
+.root-layout-body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.root-layout-body main {
+  flex: 1;
+  display: flex;
+  min-height: 0; 
+  overflow: hidden; 
+  gap: 1.2rem;
+}

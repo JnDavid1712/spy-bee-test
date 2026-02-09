@@ -1,0 +1,26 @@
+.icon{
+    stroke: var(--text-main);
+    color: var(--text-main);
+}
+
+.summaryToolbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0rem 0rem;
+    border-bottom: 1px solid #F6F7F8;
+}
+
+.filterIconContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.4rem 0.7rem;
+}
+
+.filterText {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-main);
+    line-height: 0.9rem;
+}

@@ -1,0 +1,122 @@
+
+.tableContainer {
+    flex: 1;
+    overflow: auto !important;
+    min-height: 0;
+    background-color: var(--color-surface);
+    border-radius: var(--border-radius);
+    -webkit-border-radius: var(--border-radius);
+    -moz-border-radius: var(--border-radius);
+    -ms-border-radius: var(--border-radius);
+    -o-border-radius: var(--border-radius);
+    max-height: 250px;
+}
+
+.summaryTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableHeader {
+    position: sticky;
+    top: 0;
+    z-index: 9;
+    background-color: #F5F5F5;
+}
+
+.tableHeaderCell {
+    border-bottom: 2px solid var(--color-bg-main);
+    text-align: left;
+}
+
+.headerTitle {
+    padding: 0.5rem 0.8rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--text-main);
+}
+
+.tableCell {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    border-bottom: 2px solid var(--color-bg-main);
+}
+
+.teamContainer{
+    display: flex;
+}
+
+.teamContainer .teamHexagon{
+    margin-left: -1.5px;
+    font-size: 0.6rem;
+}
+
+
+.itemCell{
+    color: var(--text-muted);
+}
+
+.projectInfo{
+    display: flex;
+    flex-direction: column;
+}
+
+.projectName{
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.description{
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 140px;
+}
+
+.limitDateContainer{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.limitTimeContainer{
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.limitDate{
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.limitIcon{
+    stroke: var(--text-muted);
+    width: 14px;
+    height: 14px;
+}
+
+.limitTime{
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1rem;
+}
+
+
+@media (max-width: 1100px) {
+    .tableCell {
+        font-size: 0.85rem;
+    }
+
+    .headerTitle {
+        font-size: 0.8rem;
+    }
+
+    .description{
+        max-width: 100px;
+    }
+}

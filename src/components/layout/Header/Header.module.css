@@ -1,0 +1,9 @@
+.header{
+    background-color: #3D3D3D;
+    padding: 0.7rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 0;
+}
+

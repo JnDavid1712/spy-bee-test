@@ -1,0 +1,37 @@
+.generalContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-surface);
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 440px;  
+    height: 100%;
+
+}
+
+.summaryDashboard{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.summaryStats{
+    display: flex;
+    gap: 0.7rem;
+}
+
+.icon{
+    color: var(--text-main);
+}
+
+.summaryContent{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+    padding: 1rem;
+}

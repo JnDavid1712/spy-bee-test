@@ -1,0 +1,39 @@
+.summarySection{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.5rem;
+    gap: 1rem;
+}
+
+.summaryHeaderContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summaryHeader{
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.summaryTitle{
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.viewAll{
+    color: #559AF4;
+    font-weight: 500;
+}
+
+@media (max-width:1100px) {
+    .summaryTitle {
+        font-size: 1rem;
+    }
+
+    .viewAll {
+        font-size: 0.9rem;
+    }
+}
