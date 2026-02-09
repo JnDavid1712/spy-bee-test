@@ -16,7 +16,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Mi Proyecto",
+  title: "Spybee Dashboard",
   description: "Dashboard",
 };
 
